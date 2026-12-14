@@ -27,9 +27,10 @@
 	},
 	"dependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@astrojs/rss": "^4.0.19",
-		"@astrojs/sitemap": "^3.7.6",
-		"@astrojs/svelte": "7.2.5",
+		"@astrojs/markdown-remark": "^7.4.0",
+		"@astrojs/rss": "^4.0.20",
+		"@astrojs/sitemap": "^3.7.8",
+		"@astrojs/svelte": "9.1.7",
 		"@expressive-code/core": "^0.44.4",
 		"@expressive-code/plugin-collapsible-sections": "^0.44.4",
 		"@expressive-code/plugin-line-numbers": "^0.44.4",
@@ -46,7 +47,7 @@
 		"@tailwindcss/cli": "^4.3.5",
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.5",
-		"astro": "5.18.2",
+		"astro": "7.5.1",
 		"astro-expressive-code": "^0.44.4",
 		"astro-icon": "^1.2.0",
 		"axios": "^1.21.1",
@@ -82,7 +83,7 @@
 		"unist-util-visit": "^5.2.0"
 	},
 	"devDependencies": {
-		"@astrojs/ts-plugin": "^1.11.0",
+		"@astrojs/ts-plugin": "^1.11.1",
 		"@iconify-json/mdi": "^1.2.3",
 		"@rollup/plugin-yaml": "^4.1.2",
 		"@types/hast": "^3.0.5",
@@ -99,9 +100,11 @@
 	"pnpm": {
 		"overrides": {
 			"@emmetio/css-parser": "https://codeload.github.com/ramya-rao-a/css-parser/tar.gz/370c480ac103bd17c7bcfb34bf5d577dc40d3660",
-			"@astrojs/rss>fast-xml-parser": "5.11.2",
+			"@astrojs/rss>fast-xml-parser": "5.12.1",
+			"@xmldom/xmldom": "0.8.15",
 			"is-svg>fast-xml-parser": "4.5.7",
-			"sharp": "0.35.5"
+			"sharp": "0.35.5",
+			"terser": "5.51.4"
 		}
 	}
 }
