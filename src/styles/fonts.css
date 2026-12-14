@@ -1,0 +1,3 @@
+/* Kept out of main.css so Tailwind's Lightning CSS pass does not expand
+   these @font-face rules before Vite emits the woff2 files. */
+@import "@fontsource-variable/jetbrains-mono/wght.css";
